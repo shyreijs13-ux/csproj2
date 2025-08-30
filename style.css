@@ -1,0 +1,101 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 1px solid #ddd;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+}
+.logo-img {
+  height: 80px; 
+  width: auto;  
+  margin-right: 10px;
+}
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+.hero {
+  background: #eee;
+  padding: 80px 20px;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+.hero p {
+  font-size: 16px;
+  color: #666;
+}
+
+.content {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.content h2 {
+  font-size: 22px;
+  margin-top: 30px;
+}
+.content p {
+  line-height: 1.6;
+  margin: 15px 0;
+}
+.content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+.content table, th, td {
+  border: 1px solid #aaa;
+}
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+th {
+  background: #f2f2f2;
+}
+
+img {
+  width: 600px;  
+  height: auto;   
+  display: block;
+  margin: 0 auto; 
+  border-radius: 8px; 
+}
+
+
+footer {
+  border-top: 1px solid #ddd;
+  padding: 20px 30px;
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+footer a {
+  color: #333;
+  text-decoration: none;
+}
+footer a:hover {
+  text-decoration: underline;
+}
